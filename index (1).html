@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Rock Paper Scissors</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="modal" id="endModal">
+  <div class="modal-card">
+    <h2 id="endTitle"></h2>
+    <p id="endScore"></p>
+    <button class="primary" onclick="resetRPS()">Play Again</button>
+  </div>
+</div>
+
+<div class="app">
+  <header>
+    <h1>Rock • Paper • Scissors</h1>
+    <div class="controls">
+      <select id="bestOf">
+        <option value="1">Best of 1</option>
+        <option value="3" selected>Best of 3</option>
+        <option value="5">Best of 5</option>
+      </select>
+      <button id="reset">Reset</button>
+    </div>
+  </header>
+
+  <main class="board">
+    <section class="panel">
+      <div class="score">
+        <div class="pill"><h3>Player</h3><p id="playerScore">0</p></div>
+        <div class="pill"><h3>Rounds</h3><p id="rounds">0</p></div>
+        <div class="pill"><h3>CPU</h3><p id="compScore">0</p></div>
+      </div>
+
+      <div class="choices">
+        <div class="choice" data-move="rock"><div class="emoji">👊</div><span>Rock</span></div>
+        <div class="choice" data-move="paper"><div class="emoji">✋</div><span>Paper</span></div>
+        <div class="choice" data-move="scissors"><div class="emoji">✌️</div><span>Scissors</span></div>
+      </div>
+    </section>
+
+    <aside class="panel result draw">
+      <h2 id="roundResult">Make your move</h2>
+      <div class="hands">
+        <div class="hand"><div class="emoji" id="playerHand">❔</div><small>You</small></div>
+        <div class="hand"><div class="emoji" id="compHand">❔</div><small>CPU</small></div>
+      </div>
+    </aside>
+  </main>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
